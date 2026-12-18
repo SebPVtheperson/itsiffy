@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ItsIffy.com — Reviews</title>
+<style>
+* { box-sizing: border-box }
+body {
+  background: #008080;
+  font: 14px Tahoma, Arial, sans-serif;
+  margin: 0;
+  padding: 16px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+}
+main {
+  width: min(100%, 370px);
+  background: silver;
+  border: 2px solid black;
+  box-shadow: 4px 4px black;
+}
+h1 {
+  margin: 0;
+  background: navy;
+  color: white;
+  font-size: 16px;
+  padding: 4px 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+nav { display: flex; margin: 16px 14px 0 }
+a {
+  flex: 1;
+  color: black;
+  text-align: center;
+  text-decoration: none;
+  padding: 7px 0;
+  border: 2px outset white;
+}
+svg { display: block; width: 32px; margin: 0 auto 4px }
+a:focus-visible { outline: 1px dotted black; outline-offset: -5px }
+a:active, main:has(#movies:target) [href="#movies"],
+main:has(#series:target) [href="#series"],
+main:not(:has(#movies:target, #series:target)) [href="#games"] {
+  background: #ddd;
+  border-style: inset;
+  font-weight: bold;
+}
+section {
+  display: none;
+  margin: 12px 14px 14px;
+  background: white;
+  border: 2px inset white;
+  min-height: 112px;
+}
+section:target, main:not(:has(section:target)) #games { display: block }
+h2 { font-size: 14px; margin: 0; padding: 4px 7px; background: silver; border-bottom: 1px solid gray }
+p { text-align: center; margin: 32px 0; color: #555 }
+</style>
+</head>
+<body>
+<main>
+  <h1>ItsIffy.com - Reviews</h1>
+  <nav aria-label="Review categories">
+    <a href="#games">
+      <svg aria-hidden="true" viewBox="0 0 32 32" shape-rendering="crispEdges">
+        <path fill="none" stroke="black" stroke-width="2" d="M16 12V6h7V2"/>
+        <path stroke="black" stroke-width="2" fill="#eee" d="M6 10h20v2h2v4h2v11h-6l-4-5h-8l-4 5H2V16h2v-4h2z"/>
+        <path d="M5 16h3v-3h3v3h3v3h-3v3H8v-3H5z"/>
+        <path fill="red" d="M23 13h4v4h-4z"/><path fill="blue" d="M18 17h4v4h-4z"/>
+      </svg>Games</a>
+    <a href="#movies">
+      <svg aria-hidden="true" viewBox="0 0 32 32" shape-rendering="crispEdges">
+        <path d="M2 8l26-6 2 6-26 6h26v15H3V14z"/>
+        <path stroke="white" stroke-width="4" d="M6 8l4 4m4-6 4 4m4-6 4 4M6 15l-2 4m10-4-3 4m11-4-3 4m10-4-3 4"/>
+        <path stroke="white" d="M6 22h21M6 25h14"/>
+      </svg>Movies</a>
+    <a href="#series">
+      <svg aria-hidden="true" viewBox="0 0 32 32" shape-rendering="crispEdges">
+        <path stroke="black" stroke-width="2" fill="gray" d="M9 1l7 7 7-7M2 8h28v19H2zM6 29h5m10 0h5"/>
+        <rect x="5" y="11" width="18" height="13" rx="3" fill="navy" stroke="black"/>
+        <path stroke="cyan" stroke-width="2" d="M7 17v-3h6"/>
+        <path stroke="white" stroke-width="2" d="M25 13h3m-3 4h3"/>
+        <path fill="lime" d="M25 22h2v2h-2z"/>
+      </svg>Series</a>
+  </nav>
+  <section id="games"><h2>Game reviews</h2><p>No game reviews yet.</p></section>
+  <section id="movies"><h2>Movie reviews</h2><p>No movie reviews yet.</p></section>
+  <section id="series"><h2>Series reviews</h2><p>No series reviews yet.</p></section>
+</main>
+</body>
+</html>
